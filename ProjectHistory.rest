@@ -1,0 +1,8 @@
+This project is almost 5 years old!
+
+The original work was doneby Bernd Kreuss in 2009:
+https://sites.google.com/site/prof7bit/metatrader-python-integration
+
+Contributions by C. Polymeris
+http://chiselapp.com/user/polymeris/repository/metatraderpy/index
+
