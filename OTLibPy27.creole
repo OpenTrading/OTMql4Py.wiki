@@ -9,6 +9,8 @@ If you set the variable to 1, you will only see errors; if you set
 it to 2 you will see warnings and errors...
 The Mt4 code can use vLog(iLevel, uMsg) to log accordingly.
 The Python code can use vLog(iLevel, sMsg) to log accordingly.
+Wrappers around the imported funtions for strings:
+they expect uchar[] arrays, not unicode strings.
 
 {{{void vPyExecuteUnicode (string uSource) }}}
 
@@ -34,6 +36,17 @@ not be exposed to handles of python objects.
 {{{void vPyPrintAndClearLastError() }}}
     You MUST do something to clear any error condition
     or the system will crash, as documented in the Python manual.
+
+{{{string ePySafeExec(string uSource) }}}
+    Evaluate a python expression has no return value
+    and return any errors as a string, otherwise return ""
+    In the caller you should have something like:
+    {{{
+    if (StringCompare(uRetval, "") != 0) {
+    Print("Error in Python execing: " + uSource + "\n" + res);
+    <do something as a result of the failure>
+    }
+    }}}
 
 {{{string uPySafeEval(string uSource) }}}
     Evaluate a python expression that will evaluate to a string
