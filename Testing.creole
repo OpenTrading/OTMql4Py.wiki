@@ -2,6 +2,12 @@
 
 There are some initial tests in the file
 {{{MQL4/Scripts/OTMql4/OTMql4PyTest.mq4}}}
+
+Warning! Typo in Line 12 of the file {{{MQL4/Scripts/OTMql4/OTMql4PyTest.mq4}}} 
+{{{#include <OTMql4/OTLibLog.mqh>}}}
+should be changed to the following 
+{{{#include <OTMql4/OTLibPyLog.mqh>}}}
+
 Attach this script to a chart and it will run a series of simple tests;
 you can choose which tests to run as inputs when you attach the script.
 Look at the Experts log window for messages; errors will start with the
